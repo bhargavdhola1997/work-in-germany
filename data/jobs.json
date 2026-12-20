@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "total": 41795,
-    "last_updated": "2026-12-20 16:52 UTC"
+    "total": 41840,
+    "last_updated": "2026-12-20 21:12 UTC"
   },
   "jobs": [
     {
@@ -76,7 +76,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-20T11:40:34.410849+00:00"
     },
     {
@@ -950,6 +950,351 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_indeed_253855996",
+      "company": "CLERA",
+      "company_type": "",
+      "title": "Product Engineer",
+      "location": "Munich, BY",
+      "url": "https://de.indeed.com/viewjob?jk=ccc26aa7a78d269f",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "sponsor",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_268593529",
+      "company": "Clera US",
+      "company_type": "",
+      "title": "Coding Expert, AI Code Reviewer",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=66da124e2f8b84ca",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_854866806",
+      "company": "Ignite Travel",
+      "company_type": "",
+      "title": "German-Speaking Full-Stack Developer– Healthcare / MedTech",
+      "location": "Hamburg, HH",
+      "url": "https://de.indeed.com/viewjob?jk=f44e75b8ac157929",
+      "posted_at": "2026-12-20",
+      "category": "Software Engineering",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_501326762",
+      "company": "Code Compass 🧭",
+      "company_type": "",
+      "title": "AI ML Engineer",
+      "location": "Hamburg",
+      "url": "https://www.linkedin.com/jobs/view/4502823754",
+      "posted_at": "2026-12-20",
+      "category": "Data Science & ML",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_185878452",
+      "company": "Ignite Travel",
+      "company_type": "",
+      "title": "German-Speaking Full-Stack Developer– Healthcare / MedTech",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=4437c8cdba1af1e6",
+      "posted_at": "2026-12-20",
+      "category": "Software Engineering",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_68454944",
+      "company": "Finanz Informatik",
+      "company_type": "",
+      "title": "Software-Entwickler Backend (m/w/d)",
+      "location": "Frankfurt, Hesse",
+      "url": "https://www.linkedin.com/jobs/view/4504521573",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_429403327",
+      "company": "GÖK Consulting GmbH",
+      "company_type": "",
+      "title": "Junior IT Consultant HealthCare (m/w/d)",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=7860e229d56a22f2",
+      "posted_at": "2026-12-20",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_237902147",
+      "company": "GÖK Consulting GmbH",
+      "company_type": "",
+      "title": "IT Consultant HealthCare (m/w/d)",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=eda6bcf1062cb2d5",
+      "posted_at": "2026-12-20",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_702500270",
+      "company": "CLERA",
+      "company_type": "",
+      "title": "Head of Sales",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=0d8e81f12f2e29bb",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_243762594",
+      "company": "Sidecrew",
+      "company_type": "",
+      "title": "Servicekraft (m/w/d) - Sylvesterparty",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=66f72918bef4e4d7",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_251423852",
+      "company": "Anna-Maria Witzgall",
+      "company_type": "",
+      "title": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote | Start ASAP)",
+      "location": "Bamberg, BY",
+      "url": "https://de.indeed.com/viewjob?jk=26bcbf1483afc4b3",
+      "posted_at": "2026-12-20",
+      "category": "Werkstudent & Internship",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_542692904",
+      "company": "digicare360",
+      "company_type": "",
+      "title": "Organisationsassistenz (m/w/d) für Wissenschaft und Lehre – remote, freie Mitarbeit",
+      "location": "Home Office",
+      "url": "https://de.indeed.com/viewjob?jk=02dee6b27276991f",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_696557669",
+      "company": "Hotel Sandkorn GmbH",
+      "company_type": "",
+      "title": "Werkstudent/in Front Office / Rezeption (m/w/d)",
+      "location": "Nuremberg, BY",
+      "url": "https://de.indeed.com/viewjob?jk=b77ba8cab448dbea",
+      "posted_at": "2026-12-20",
+      "category": "Werkstudent & Internship",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_706975185",
+      "company": "Garten und Landschaftsbau Nico Krebs",
+      "company_type": "",
+      "title": "Bürohilfe / Büroassistenz (m/w/d) auf Minijob-Basis gesucht",
+      "location": "Graben-Neudorf, BW",
+      "url": "https://de.indeed.com/viewjob?jk=1923486e628c2ed5",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_500119215",
+      "company": "Fair Gastro GmbH",
+      "company_type": "",
+      "title": "Eisverkäufer (m/w/d)",
+      "location": "Leipzig, SN",
+      "url": "https://de.indeed.com/viewjob?jk=56062dd57ce1f444",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_35829297",
+      "company": "Upsters",
+      "company_type": "",
+      "title": "Werkstudent Sales Außendienst (w/m/d) | Working Student | LEH Start-Up",
+      "location": "Frankfurt, Hesse",
+      "url": "https://www.linkedin.com/jobs/view/4502825809",
+      "posted_at": "2026-12-20",
+      "category": "Werkstudent & Internship",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_432660542",
+      "company": "Lini's Bites",
+      "company_type": "",
+      "title": "Praktikum Social Media (m/w/d) | bei getvuel",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4502827467",
+      "posted_at": "2026-12-20",
+      "category": "Marketing & Sales",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_275086148",
+      "company": "Kartenliebe GmbH",
+      "company_type": "",
+      "title": "Praktikum Online Marketing (m/w/d)",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4504506403",
+      "posted_at": "2026-12-20",
+      "category": "Marketing & Sales",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_236804291",
+      "company": "Burgermeister Franchise GmbH",
+      "company_type": "",
+      "title": "IT-Administrator / Systemadministrator (m/w/d) – Burgermeister HQ Berlin",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=969d8388672794f0",
+      "posted_at": "2026-12-20",
+      "category": "Infrastructure & SRE",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_273178523",
+      "company": "Universitätsklinikum Gießen und Marburg GmbH",
+      "company_type": "",
+      "title": "Ausbildung Fachinformatiker Systemintegration (m/w/d)",
+      "location": "Gießen, HE",
+      "url": "https://de.indeed.com/viewjob?jk=f85ac8509b540671",
+      "posted_at": "2026-12-20",
+      "category": "Trainee & Ausbildung",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_744351611",
+      "company": "TecTake GmbH",
+      "company_type": "",
+      "title": "Junior Specialist Automation & AI (m/w/d)",
+      "location": "Höchberg, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4502822509",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_690881390",
+      "company": "Red Bull",
+      "company_type": "",
+      "title": "Außendienst Handel / Field Sales Activator (Merchandiser) - Gelsenkirchen, Oberhausen & Dortmund",
+      "location": "Gelsenkirchen, North Rhine-Westphalia",
+      "url": "https://www.linkedin.com/jobs/view/4480391668",
+      "posted_at": "2026-12-20",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_996691580",
+      "company": "Helsing",
+      "company_type": "",
+      "title": "Staff AI Research Engineer - 3D Computer Vision",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4486609067",
+      "posted_at": "2026-12-20",
+      "category": "Data Science & ML",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "js_indeed_956890321",
       "company": "wynwood tech LLC",
       "company_type": "",
@@ -1276,7 +1621,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-19T11:35:53.874747+00:00"
     },
     {
@@ -2975,6 +3320,21 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_463228619",
+      "company": "zeb consulting",
+      "company_type": "",
+      "title": "Strategy Consultant Banking & Insurance (w|m|d)",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4479552904",
+      "posted_at": "2026-12-19",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "js_indeed_370839406",
       "company": "ESG Elektroniksystem- und Logistik-GmbH",
       "company_type": "",
@@ -3196,7 +3556,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-20T10:46:42.458610+00:00"
     },
     {
@@ -3211,7 +3571,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -3241,7 +3601,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T12:03:29.623401+00:00"
     },
     {
@@ -3256,7 +3616,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T12:03:29.623401+00:00"
     },
     {
@@ -5146,7 +5506,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -5161,7 +5521,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -5191,7 +5551,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -5206,7 +5566,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -5221,7 +5581,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-27T17:14:43.490735+00:00"
     },
     {
@@ -5236,7 +5596,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T17:26:44.094988+00:00"
     },
     {
@@ -5251,7 +5611,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T17:26:44.094988+00:00"
     },
     {
@@ -5266,7 +5626,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T17:26:44.094988+00:00"
     },
     {
@@ -5281,7 +5641,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T17:26:44.094988+00:00"
     },
     {
@@ -9436,7 +9796,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T20:21:35.270330+00:00"
     },
     {
@@ -9451,7 +9811,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -9466,7 +9826,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-01T13:50:21.151368+00:00"
     },
     {
@@ -9481,7 +9841,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-04T12:38:43.710738+00:00"
     },
     {
@@ -9496,7 +9856,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-03T19:23:54.878377+00:00"
     },
     {
@@ -9511,7 +9871,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-15T13:21:08.478800+00:00"
     },
     {
@@ -9526,7 +9886,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-23T10:54:51.653177+00:00"
     },
     {
@@ -9541,7 +9901,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-19T11:41:48.805311+00:00"
     },
     {
@@ -9556,7 +9916,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T21:48:38.916376+00:00"
     },
     {
@@ -9571,7 +9931,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T21:48:38.916376+00:00"
     },
     {
@@ -9586,7 +9946,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T21:42:11.012769+00:00"
     },
     {
@@ -9601,7 +9961,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-18T21:42:11.012769+00:00"
     },
     {
@@ -12991,7 +13351,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-19T03:41:44.562814+00:00"
     },
     {
@@ -16130,6 +16490,96 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_242400131",
+      "company": "zeb consulting",
+      "company_type": "",
+      "title": "(Senior) Consultant / Manager Transformation (w|m|d)",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4479566186",
+      "posted_at": "2026-12-18",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_604523815",
+      "company": "EY-Parthenon",
+      "company_type": "",
+      "title": "EY-Parthenon (Senior) Consultant - Healthcare - Strategy and Transactions (w/m/d)",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4320319238",
+      "posted_at": "2026-12-18",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_789698946",
+      "company": "F.S. Kustermann GmbH",
+      "company_type": "",
+      "title": "Werkstudent Assistenz Marketing (m/w/d)",
+      "location": "Munich, BY",
+      "url": "https://de.indeed.com/viewjob?jk=5e633ff0fc537e5d",
+      "posted_at": "2026-12-18",
+      "category": "Werkstudent & Internship",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_300608605",
+      "company": "HNO München",
+      "company_type": "",
+      "title": "Studentische Aushilfe (m/w/d)",
+      "location": "Munich, BY",
+      "url": "https://de.indeed.com/viewjob?jk=452335b759312059",
+      "posted_at": "2026-12-18",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_704936038",
+      "company": "US United States Army Installation Management Command",
+      "company_type": "",
+      "title": "Recreation Aid NF-01",
+      "location": "Vilseck, BY",
+      "url": "https://de.indeed.com/viewjob?jk=af02fd53908fe3e9",
+      "posted_at": "2026-12-18",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_460576890",
+      "company": "Shereen Patzelt",
+      "company_type": "",
+      "title": "Dein Einstieg im Finanzvertrieb (m/w/d)",
+      "location": "Chemnitz, Saxony",
+      "url": "https://www.linkedin.com/jobs/view/4503968586",
+      "posted_at": "2026-12-18",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "js_indeed_639400873",
       "company": "Salesforce",
       "company_type": "",
@@ -16426,7 +16876,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -16441,7 +16891,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -16456,7 +16906,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -16471,7 +16921,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -16486,7 +16936,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -16516,7 +16966,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-05T00:41:07.023208+00:00"
     },
     {
@@ -16531,7 +16981,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-05T00:41:07.023208+00:00"
     },
     {
@@ -16546,7 +16996,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -16576,7 +17026,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-17T10:51:35.699562+00:00"
     },
     {
@@ -16591,7 +17041,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-12T14:01:43.426762+00:00"
     },
     {
@@ -16606,7 +17056,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-23T17:18:35.633357+00:00"
     },
     {
@@ -16621,7 +17071,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T00:22:04.476197+00:00"
     },
     {
@@ -16636,7 +17086,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-13T13:48:20.304842+00:00"
     },
     {
@@ -16651,7 +17101,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-09T14:48:39.633519+00:00"
     },
     {
@@ -16666,7 +17116,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-09T12:30:06.766623+00:00"
     },
     {
@@ -16681,7 +17131,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -16696,7 +17146,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T17:16:10.669659+00:00"
     },
     {
@@ -16711,7 +17161,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -16726,7 +17176,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16741,7 +17191,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16756,7 +17206,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16771,7 +17221,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16786,7 +17236,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16801,7 +17251,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16816,7 +17266,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16831,7 +17281,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16846,7 +17296,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16861,7 +17311,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16876,7 +17326,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16891,7 +17341,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16921,7 +17371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16936,7 +17386,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16951,7 +17401,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16966,7 +17416,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16981,7 +17431,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -16996,7 +17446,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17011,7 +17461,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17026,7 +17476,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17041,7 +17491,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17056,7 +17506,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17071,7 +17521,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17086,7 +17536,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17101,7 +17551,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17116,7 +17566,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17131,7 +17581,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17146,7 +17596,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17161,7 +17611,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17176,7 +17626,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17191,7 +17641,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17206,7 +17656,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17221,7 +17671,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17236,7 +17686,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17251,7 +17701,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17266,7 +17716,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17281,7 +17731,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17296,7 +17746,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17311,7 +17761,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17326,7 +17776,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17341,7 +17791,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17356,7 +17806,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17371,7 +17821,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17386,7 +17836,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17401,7 +17851,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17416,7 +17866,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17431,7 +17881,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17446,7 +17896,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17461,7 +17911,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17476,7 +17926,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17491,7 +17941,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17506,7 +17956,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17521,7 +17971,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17536,7 +17986,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17551,7 +18001,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17566,7 +18016,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17596,7 +18046,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17611,7 +18061,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17626,7 +18076,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17641,7 +18091,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17656,7 +18106,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17671,7 +18121,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17686,7 +18136,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17701,7 +18151,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17716,7 +18166,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17731,7 +18181,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17746,7 +18196,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17761,7 +18211,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17776,7 +18226,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17791,7 +18241,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17806,7 +18256,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17821,7 +18271,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17836,7 +18286,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17851,7 +18301,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17866,7 +18316,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17896,7 +18346,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -17911,7 +18361,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T12:23:48.737181+00:00"
     },
     {
@@ -19546,7 +19996,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -19561,7 +20011,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -19576,7 +20026,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -19591,7 +20041,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-26T16:27:09.811336+00:00"
     },
     {
@@ -19606,7 +20056,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-26T16:27:09.811336+00:00"
     },
     {
@@ -19621,7 +20071,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -19636,7 +20086,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -19651,7 +20101,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -19666,7 +20116,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -19681,7 +20131,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -19696,7 +20146,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -19711,7 +20161,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-18T10:27:14.933048+00:00"
     },
     {
@@ -19726,7 +20176,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-05T00:41:07.023208+00:00"
     },
     {
@@ -19741,7 +20191,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T15:40:04.994574+00:00"
     },
     {
@@ -19771,7 +20221,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19786,7 +20236,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19801,7 +20251,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19816,7 +20266,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19831,7 +20281,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19846,7 +20296,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19861,7 +20311,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19876,7 +20326,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19891,7 +20341,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19906,7 +20356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19921,7 +20371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19936,7 +20386,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19951,7 +20401,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19966,7 +20416,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19981,7 +20431,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -19996,7 +20446,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-17T21:52:39.818730+00:00"
     },
     {
@@ -24976,7 +25426,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-20T21:15:19.194741+00:00"
     },
     {
@@ -30125,6 +30575,51 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_39206107",
+      "company": "Flatiron Health",
+      "company_type": "",
+      "title": "Product Manager (LLM Curated Data Products)",
+      "location": "Berlin Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4503793316",
+      "posted_at": "2026-12-17",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_131168601",
+      "company": "Arthrex GmbH",
+      "company_type": "",
+      "title": "(Associate) AI Product Manager (m/w/d)",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4503716666",
+      "posted_at": "2026-12-17",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_100775116",
+      "company": "Trading 212",
+      "company_type": "",
+      "title": "Product Manager",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4493455607",
+      "posted_at": "2026-12-17",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "js_indeed_106974696",
       "company": "Mozilla Corporation",
       "company_type": "",
@@ -30541,7 +31036,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -30571,7 +31066,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -30586,7 +31081,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -30601,7 +31096,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -30616,7 +31111,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-26T16:27:09.811336+00:00"
     },
     {
@@ -30631,7 +31126,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -30646,7 +31141,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -30661,7 +31156,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -30676,7 +31171,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T09:32:03.440664+00:00"
     },
     {
@@ -30691,7 +31186,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -30706,7 +31201,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -30721,7 +31216,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -30736,7 +31231,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-23T10:41:13.147194+00:00"
     },
     {
@@ -30751,7 +31246,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-17T18:39:50.774305+00:00"
     },
     {
@@ -30766,7 +31261,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -30781,7 +31276,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-28T13:44:02.132217+00:00"
     },
     {
@@ -30796,7 +31291,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-07T18:17:08.782188+00:00"
     },
     {
@@ -30811,7 +31306,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -30826,7 +31321,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -30841,7 +31336,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-20T12:41:36.256191+00:00"
     },
     {
@@ -30856,7 +31351,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-03T19:23:54.878377+00:00"
     },
     {
@@ -30871,7 +31366,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-28T23:24:49.854568+00:00"
     },
     {
@@ -30886,7 +31381,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -30901,7 +31396,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -30916,7 +31411,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-07T11:14:40.704280+00:00"
     },
     {
@@ -30931,7 +31426,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T01:35:29.281741+00:00"
     },
     {
@@ -30946,7 +31441,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T01:35:29.281741+00:00"
     },
     {
@@ -30976,7 +31471,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -30991,7 +31486,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -31006,7 +31501,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T00:22:04.476197+00:00"
     },
     {
@@ -31021,7 +31516,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -31036,7 +31531,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -31051,7 +31546,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -31066,7 +31561,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -31096,7 +31591,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -31111,7 +31606,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T16:44:57.294256+00:00"
     },
     {
@@ -34771,7 +35266,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T22:51:25.772674+00:00"
     },
     {
@@ -34786,7 +35281,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-23T10:54:51.653177+00:00"
     },
     {
@@ -34801,7 +35296,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-03T09:16:04.411693+00:00"
     },
     {
@@ -34816,7 +35311,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T23:43:53.387893+00:00"
     },
     {
@@ -34831,7 +35326,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-31T22:27:30.415285+00:00"
     },
     {
@@ -34846,7 +35341,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-23T16:00:25.359639+00:00"
     },
     {
@@ -34861,7 +35356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-10T18:57:53.756163+00:00"
     },
     {
@@ -34876,7 +35371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-29T19:17:57.173165+00:00"
     },
     {
@@ -34891,7 +35386,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -34906,7 +35401,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -34921,7 +35416,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T03:54:43.430154+00:00"
     },
     {
@@ -34936,7 +35431,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -34951,7 +35446,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T15:40:04.994574+00:00"
     },
     {
@@ -34966,7 +35461,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-20T16:12:22.804833+00:00"
     },
     {
@@ -34981,7 +35476,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-29T18:00:21.104309+00:00"
     },
     {
@@ -34996,7 +35491,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-19T11:41:48.805311+00:00"
     },
     {
@@ -35056,7 +35551,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -42485,6 +42980,21 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_522218382",
+      "company": "Porsche Consulting",
+      "company_type": "",
+      "title": "(Senior) Consultant (all genders) Transportation Ecosystem – main Focus UK/Ireland",
+      "location": "Hamburg, Hamburg",
+      "url": "https://www.linkedin.com/jobs/view/4494454380",
+      "posted_at": "2026-12-16",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "ps_chrono24_2936148",
       "company": "Chrono24",
       "company_type": "startup",
@@ -42496,7 +43006,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -43261,7 +43771,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-09T14:48:39.633519+00:00"
     },
     {
@@ -43276,7 +43786,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-08T12:39:52.877322+00:00"
     },
     {
@@ -43291,7 +43801,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-08T12:39:52.877322+00:00"
     },
     {
@@ -43306,7 +43816,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-08T12:39:52.877322+00:00"
     },
     {
@@ -43321,7 +43831,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-08T12:39:52.877322+00:00"
     },
     {
@@ -43336,7 +43846,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T01:10:46.069766+00:00"
     },
     {
@@ -43351,7 +43861,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -43366,7 +43876,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -43381,7 +43891,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -43396,7 +43906,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -43411,7 +43921,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -43426,7 +43936,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -43441,7 +43951,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -43456,7 +43966,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -43471,7 +43981,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-22T16:43:02.891541+00:00"
     },
     {
@@ -43486,7 +43996,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-04T15:38:48.620627+00:00"
     },
     {
@@ -43501,7 +44011,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -43516,7 +44026,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-12T09:12:10.425216+00:00"
     },
     {
@@ -43531,7 +44041,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -43546,7 +44056,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-17T16:05:46.557918+00:00"
     },
     {
@@ -43561,7 +44071,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-05T23:15:55.572833+00:00"
     },
     {
@@ -43576,7 +44086,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-30T08:32:10.992057+00:00"
     },
     {
@@ -43591,7 +44101,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-08T10:32:12.381952+00:00"
     },
     {
@@ -43606,7 +44116,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-13T22:12:59.597863+00:00"
     },
     {
@@ -43621,7 +44131,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-15T16:07:26.089739+00:00"
     },
     {
@@ -43636,7 +44146,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-28T18:07:59.318744+00:00"
     },
     {
@@ -43651,7 +44161,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-12T08:38:59.443732+00:00"
     },
     {
@@ -43666,7 +44176,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T01:35:29.281741+00:00"
     },
     {
@@ -43681,7 +44191,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-05T13:56:04.355068+00:00"
     },
     {
@@ -43711,7 +44221,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-15T10:44:02.607172+00:00"
     },
     {
@@ -43726,7 +44236,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-04T23:14:01.896016+00:00"
     },
     {
@@ -43741,7 +44251,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T15:40:04.994574+00:00"
     },
     {
@@ -43771,7 +44281,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T16:10:43.884770+00:00"
     },
     {
@@ -43786,7 +44296,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T16:10:43.884770+00:00"
     },
     {
@@ -43801,7 +44311,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-13T22:12:59.597863+00:00"
     },
     {
@@ -43816,7 +44326,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -43831,7 +44341,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-20T16:12:22.804833+00:00"
     },
     {
@@ -43846,7 +44356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-24T21:09:51.663437+00:00"
     },
     {
@@ -43861,7 +44371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-13T22:12:59.597863+00:00"
     },
     {
@@ -43876,7 +44386,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-04T15:38:48.620627+00:00"
     },
     {
@@ -43891,7 +44401,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-22T11:03:07.088237+00:00"
     },
     {
@@ -43906,7 +44416,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-05T19:46:14.038104+00:00"
     },
     {
@@ -43936,7 +44446,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-29T18:00:21.104309+00:00"
     },
     {
@@ -43951,7 +44461,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-01T10:59:09.490513+00:00"
     },
     {
@@ -43966,7 +44476,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-22T11:03:07.088237+00:00"
     },
     {
@@ -43981,7 +44491,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-15T20:52:06.919918+00:00"
     },
     {
@@ -43996,7 +44506,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-22T11:48:08.265239+00:00"
     },
     {
@@ -44011,7 +44521,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -44026,7 +44536,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-08T10:32:12.381952+00:00"
     },
     {
@@ -44056,7 +44566,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-01T16:01:54.877122+00:00"
     },
     {
@@ -44071,7 +44581,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T20:21:35.270330+00:00"
     },
     {
@@ -44086,7 +44596,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-14T21:25:34.977706+00:00"
     },
     {
@@ -44101,7 +44611,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-23T17:18:35.633357+00:00"
     },
     {
@@ -44116,7 +44626,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T01:41:30.000744+00:00"
     },
     {
@@ -44131,7 +44641,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T01:41:30.000744+00:00"
     },
     {
@@ -44146,7 +44656,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-22T21:13:24.143903+00:00"
     },
     {
@@ -44161,7 +44671,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T01:10:46.069766+00:00"
     },
     {
@@ -44176,7 +44686,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-27T17:14:43.490735+00:00"
     },
     {
@@ -44191,7 +44701,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-05T23:15:55.572833+00:00"
     },
     {
@@ -44206,7 +44716,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-28T19:35:20.783426+00:00"
     },
     {
@@ -44221,7 +44731,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T10:28:35.731431+00:00"
     },
     {
@@ -44236,7 +44746,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-22T16:30:13.718562+00:00"
     },
     {
@@ -44251,7 +44761,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-23T21:03:58.901872+00:00"
     },
     {
@@ -44266,7 +44776,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-30T17:39:33.338083+00:00"
     },
     {
@@ -44281,7 +44791,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -44296,7 +44806,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -44311,7 +44821,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -44326,7 +44836,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -44341,7 +44851,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -44401,7 +44911,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-16T05:39:12.267311+00:00"
     },
     {
@@ -54815,6 +55325,51 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_282287745",
+      "company": "PROMOS consult",
+      "company_type": "",
+      "title": "Senior SAP Consultant (m/w/d) - Real Estate Management (RE, RE-FX)",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4494132063",
+      "posted_at": "2026-12-15",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_877739890",
+      "company": "Aareal Bank AG",
+      "company_type": "",
+      "title": "Produktmanager Digital Banking & Payments (w/m/d)",
+      "location": "Wiesbaden, Hesse",
+      "url": "https://www.linkedin.com/jobs/view/4500715544",
+      "posted_at": "2026-12-15",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_666995911",
+      "company": "AI Futures",
+      "company_type": "",
+      "title": "Senior Digital Product Manager | Leading German Media Group | Up to €100k",
+      "location": "Hamburg",
+      "url": "https://www.linkedin.com/jobs/view/4500715024",
+      "posted_at": "2026-12-15",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "gh_celonis_7826212003",
       "company": "Celonis",
       "company_type": "unicorn",
@@ -54826,7 +55381,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-04T19:35:53.979953+00:00"
     },
     {
@@ -54841,7 +55396,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-31T19:22:50.865664+00:00"
     },
     {
@@ -54856,7 +55411,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-12T14:01:43.426762+00:00"
     },
     {
@@ -54871,7 +55426,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-12T14:01:43.426762+00:00"
     },
     {
@@ -54886,7 +55441,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T23:43:53.387893+00:00"
     },
     {
@@ -54916,7 +55471,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-07T22:40:18.171535+00:00"
     },
     {
@@ -54931,7 +55486,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-27T17:14:43.490735+00:00"
     },
     {
@@ -54946,7 +55501,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-25T00:52:24.277999+00:00"
     },
     {
@@ -56461,7 +57016,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-12T09:12:10.425216+00:00"
     },
     {
@@ -56476,7 +57031,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -56491,7 +57046,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-04T13:59:50.754925+00:00"
     },
     {
@@ -56506,7 +57061,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-04T23:14:01.896016+00:00"
     },
     {
@@ -56521,7 +57076,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-04T23:14:01.896016+00:00"
     },
     {
@@ -56536,7 +57091,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-04T13:59:50.754925+00:00"
     },
     {
@@ -56551,7 +57106,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-09T14:48:39.633519+00:00"
     },
     {
@@ -56566,7 +57121,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-23T17:18:35.633357+00:00"
     },
     {
@@ -56611,7 +57166,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -56626,7 +57181,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56656,7 +57211,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56671,7 +57226,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56686,7 +57241,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56701,7 +57256,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56716,7 +57271,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56731,7 +57286,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56746,7 +57301,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56761,7 +57316,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56776,7 +57331,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56791,7 +57346,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -56806,7 +57361,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-15T09:40:14.207158+00:00"
     },
     {
@@ -66065,6 +66620,126 @@
       "first_seen": "2026-12-20T16:52:35.060240+00:00"
     },
     {
+      "id": "js_linkedin_65892984",
+      "company": "DATA-DACH (merged with BAUMLINK)",
+      "company_type": "",
+      "title": "(Senior) Data Scientist (m/w/d) in München",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4501908713",
+      "posted_at": "2026-12-14",
+      "category": "Data Science & ML",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_362703162",
+      "company": "adesso business consulting AG",
+      "company_type": "",
+      "title": "Senior Consultant SAP EWM (all genders)",
+      "location": "Hamburg, Hamburg",
+      "url": "https://www.linkedin.com/jobs/view/4376439284",
+      "posted_at": "2026-12-14",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_79380630",
+      "company": "Bolt",
+      "company_type": "",
+      "title": "Senior Product Manager, Marketplace Balancing",
+      "location": "Berlin, Berlin",
+      "url": "https://www.linkedin.com/jobs/view/4432966179",
+      "posted_at": "2026-12-14",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_178670713",
+      "company": "CPB Software (Germany) GmbH",
+      "company_type": "",
+      "title": "Technical Project Manager – Schwerpunkt Softwareentwicklung/ Banking (m/w/d)",
+      "location": "Freising, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4502302753",
+      "posted_at": "2026-12-14",
+      "category": "Product & Management",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_857992754",
+      "company": "adesso SE",
+      "company_type": "",
+      "title": "Senior Management Consultant Healthcare (all genders)",
+      "location": "Munich, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/3733039372",
+      "posted_at": "2026-12-14",
+      "category": "Business & Finance",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_171539837",
+      "company": "PURE ONE",
+      "company_type": "",
+      "title": "PR & Influencer-Marketing Manager:in (Film / Entertainment)",
+      "location": "Berlin, BE",
+      "url": "https://de.indeed.com/viewjob?jk=7d90fa589117d557",
+      "posted_at": "2026-12-14",
+      "category": "Marketing & Sales",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_indeed_454020288",
+      "company": "CIC Heide GmbH",
+      "company_type": "",
+      "title": "Service Mitarbeiter Hotellerie (FnB/Front Office)",
+      "location": "Heide, SH",
+      "url": "https://de.indeed.com/viewjob?jk=c06c5b5dc941af11",
+      "posted_at": "2026-12-14",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_indeed",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
+      "id": "js_linkedin_275488579",
+      "company": "Endress+Hauser Group",
+      "company_type": "",
+      "title": "Head of Department Innovation Planning (w/m/d)",
+      "location": "Nesselwang, Bavaria",
+      "url": "https://www.linkedin.com/jobs/view/4422363487",
+      "posted_at": "2026-12-14",
+      "category": "Other",
+      "language": "unknown",
+      "visa": "unknown",
+      "source": "jobspy_linkedin",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
+      "first_seen": "2026-12-20T21:12:11.086907+00:00"
+    },
+    {
       "id": "js_indeed_34770793",
       "company": "CLERA",
       "company_type": "",
@@ -69631,7 +70306,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-10T19:31:05.838832+00:00"
     },
     {
@@ -69646,7 +70321,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T01:10:46.069766+00:00"
     },
     {
@@ -69661,7 +70336,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -69706,7 +70381,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-11T13:21:32.590507+00:00"
     },
     {
@@ -71596,7 +72271,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T15:40:04.994574+00:00"
     },
     {
@@ -71611,7 +72286,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-29T18:00:21.104309+00:00"
     },
     {
@@ -71626,7 +72301,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-05T13:10:41.425334+00:00"
     },
     {
@@ -71641,7 +72316,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-04T10:24:39.760611+00:00"
     },
     {
@@ -71656,7 +72331,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-04T15:38:48.620627+00:00"
     },
     {
@@ -71686,7 +72361,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-12T09:12:10.425216+00:00"
     },
     {
@@ -79951,7 +80626,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-07T18:17:08.782188+00:00"
     },
     {
@@ -79981,7 +80656,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-19T18:34:30.926584+00:00"
     },
     {
@@ -79996,7 +80671,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T23:07:45.207103+00:00"
     },
     {
@@ -80011,7 +80686,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-07T18:17:08.782188+00:00"
     },
     {
@@ -80026,7 +80701,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-05T00:41:07.023208+00:00"
     },
     {
@@ -80041,7 +80716,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-30T17:25:55.319140+00:00"
     },
     {
@@ -80056,7 +80731,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -80071,7 +80746,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -80101,7 +80776,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-17T16:05:46.557918+00:00"
     },
     {
@@ -80116,7 +80791,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-14T11:25:34.581721+00:00"
     },
     {
@@ -80131,7 +80806,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-14T11:25:34.581721+00:00"
     },
     {
@@ -80146,7 +80821,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-18T15:11:08.822656+00:00"
     },
     {
@@ -80161,7 +80836,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-13T23:15:08.215993+00:00"
     },
     {
@@ -80176,7 +80851,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T22:51:25.772674+00:00"
     },
     {
@@ -80191,7 +80866,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T03:12:37.597579+00:00"
     },
     {
@@ -80206,7 +80881,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T15:43:09.912016+00:00"
     },
     {
@@ -80221,7 +80896,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -80251,7 +80926,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -80281,7 +80956,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -80296,7 +80971,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -80311,7 +80986,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T21:59:55.543400+00:00"
     },
     {
@@ -90781,7 +91456,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T09:32:03.440664+00:00"
     },
     {
@@ -90796,7 +91471,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -90811,7 +91486,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-27T17:14:43.490735+00:00"
     },
     {
@@ -90856,7 +91531,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -90871,7 +91546,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-26T16:27:09.811336+00:00"
     },
     {
@@ -90901,7 +91576,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T11:00:30.474088+00:00"
     },
     {
@@ -90916,7 +91591,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -90931,7 +91606,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -90946,7 +91621,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -90991,7 +91666,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -91021,7 +91696,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -91036,7 +91711,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-10T02:17:29.071010+00:00"
     },
     {
@@ -102616,7 +103291,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-08T09:32:03.440664+00:00"
     },
     {
@@ -103381,7 +104056,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T16:30:34.256418+00:00"
     },
     {
@@ -103396,7 +104071,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T16:30:34.256418+00:00"
     },
     {
@@ -103411,7 +104086,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T16:30:34.256418+00:00"
     },
     {
@@ -103426,7 +104101,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T16:30:34.256418+00:00"
     },
     {
@@ -103441,7 +104116,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-03T19:23:54.878377+00:00"
     },
     {
@@ -103471,7 +104146,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -103486,7 +104161,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-21T12:40:27.959049+00:00"
     },
     {
@@ -103516,7 +104191,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-03T13:26:20.739643+00:00"
     },
     {
@@ -103546,7 +104221,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-02T15:48:37.646999+00:00"
     },
     {
@@ -103561,7 +104236,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-28T18:07:59.318744+00:00"
     },
     {
@@ -103576,7 +104251,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-31T19:22:50.865664+00:00"
     },
     {
@@ -103591,7 +104266,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-12T14:47:41.116826+00:00"
     },
     {
@@ -103606,7 +104281,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-31T12:20:45.699432+00:00"
     },
     {
@@ -103621,7 +104296,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-27T16:10:43.884770+00:00"
     },
     {
@@ -103651,7 +104326,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-08T13:22:48.382656+00:00"
     },
     {
@@ -103666,7 +104341,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-27T20:18:03.966765+00:00"
     },
     {
@@ -103681,7 +104356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -103696,7 +104371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-02T20:32:14.109200+00:00"
     },
     {
@@ -103711,7 +104386,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-15T13:24:23.113524+00:00"
     },
     {
@@ -103726,7 +104401,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-15T13:24:23.113524+00:00"
     },
     {
@@ -103741,7 +104416,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-09T14:48:39.633519+00:00"
     },
     {
@@ -103771,7 +104446,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -103786,7 +104461,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -103801,7 +104476,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -103816,7 +104491,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-29T12:00:58.112386+00:00"
     },
     {
@@ -103831,7 +104506,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -103846,7 +104521,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -103861,7 +104536,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -103876,7 +104551,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-16T19:11:20.685957+00:00"
     },
     {
@@ -103891,7 +104566,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-26T17:58:46.342220+00:00"
     },
     {
@@ -103921,7 +104596,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-23T16:14:59.313321+00:00"
     },
     {
@@ -103936,7 +104611,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-21T12:40:27.959049+00:00"
     },
     {
@@ -103951,7 +104626,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -103966,7 +104641,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -103981,7 +104656,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -103996,7 +104671,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -104041,7 +104716,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-02T14:13:50.504948+00:00"
     },
     {
@@ -104071,7 +104746,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-13T13:14:59.704640+00:00"
     },
     {
@@ -104086,7 +104761,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-16T19:11:20.685957+00:00"
     },
     {
@@ -104101,7 +104776,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-22T16:10:14.324588+00:00"
     },
     {
@@ -104116,7 +104791,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-22T10:47:07.132912+00:00"
     },
     {
@@ -104131,7 +104806,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-25T12:42:21.505078+00:00"
     },
     {
@@ -104146,7 +104821,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-21T18:39:04.533507+00:00"
     },
     {
@@ -104161,7 +104836,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-11T14:42:55.701689+00:00"
     },
     {
@@ -104176,7 +104851,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-23T10:41:13.147194+00:00"
     },
     {
@@ -104191,7 +104866,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-23T10:41:13.147194+00:00"
     },
     {
@@ -113746,7 +114421,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -113761,7 +114436,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-16T15:59:51.041947+00:00"
     },
     {
@@ -113776,7 +114451,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -113791,7 +114466,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-07T14:20:41.681786+00:00"
     },
     {
@@ -113806,7 +114481,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-02T10:24:43.827513+00:00"
     },
     {
@@ -124786,7 +125461,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-20T16:12:22.804833+00:00"
     },
     {
@@ -124801,7 +125476,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-12T00:02:35.352759+00:00"
     },
     {
@@ -126436,7 +127111,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -126481,7 +127156,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -126496,7 +127171,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -126511,7 +127186,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T17:16:10.669659+00:00"
     },
     {
@@ -126526,7 +127201,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T17:16:10.669659+00:00"
     },
     {
@@ -126541,7 +127216,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-02T17:16:10.669659+00:00"
     },
     {
@@ -126556,7 +127231,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -128761,7 +129436,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-17T15:40:04.994574+00:00"
     },
     {
@@ -128776,7 +129451,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-05T00:41:07.023208+00:00"
     },
     {
@@ -136156,7 +136831,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -136171,7 +136846,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -136231,7 +136906,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-03T19:23:54.878377+00:00"
     },
     {
@@ -146266,7 +146941,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-02T15:02:06.160510+00:00"
     },
     {
@@ -150166,7 +150841,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-22T16:30:13.718562+00:00"
     },
     {
@@ -150181,7 +150856,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-18T00:40:36.151490+00:00"
     },
     {
@@ -150211,7 +150886,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-12-03T19:23:54.878377+00:00"
     },
     {
@@ -156241,7 +156916,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-07T22:40:18.171535+00:00"
     },
     {
@@ -156256,7 +156931,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-07T22:40:18.171535+00:00"
     },
     {
@@ -156286,7 +156961,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -156316,7 +156991,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -156331,7 +157006,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-30T17:39:33.338083+00:00"
     },
     {
@@ -156346,7 +157021,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -156421,7 +157096,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-25T18:41:13.974108+00:00"
     },
     {
@@ -156436,7 +157111,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-21T09:11:57.768558+00:00"
     },
     {
@@ -156451,7 +157126,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-06T19:35:56.134132+00:00"
     },
     {
@@ -156466,7 +157141,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T15:43:09.912016+00:00"
     },
     {
@@ -156481,7 +157156,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T15:43:09.912016+00:00"
     },
     {
@@ -156496,7 +157171,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T15:43:09.912016+00:00"
     },
     {
@@ -156511,7 +157186,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T15:43:09.912016+00:00"
     },
     {
@@ -156526,7 +157201,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -156541,7 +157216,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -156556,7 +157231,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-06T12:38:15.322036+00:00"
     },
     {
@@ -156571,7 +157246,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T10:28:35.731431+00:00"
     },
     {
@@ -156586,7 +157261,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T15:15:33.015061+00:00"
     },
     {
@@ -156601,7 +157276,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T15:15:33.015061+00:00"
     },
     {
@@ -156616,7 +157291,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T15:15:33.015061+00:00"
     },
     {
@@ -156631,7 +157306,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T15:15:33.015061+00:00"
     },
     {
@@ -156646,7 +157321,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-12T12:57:57.934710+00:00"
     },
     {
@@ -156661,7 +157336,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-24T12:41:11.057626+00:00"
     },
     {
@@ -156676,7 +157351,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-18T15:11:08.822656+00:00"
     },
     {
@@ -156691,7 +157366,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-18T15:11:08.822656+00:00"
     },
     {
@@ -156736,7 +157411,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-13T13:48:20.304842+00:00"
     },
     {
@@ -156751,7 +157426,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-13T13:48:20.304842+00:00"
     },
     {
@@ -156766,7 +157441,7 @@
       "language": "en_ok",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-11T13:21:41.342901+00:00"
     },
     {
@@ -156781,7 +157456,7 @@
       "language": "de_required",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T01:10:46.069766+00:00"
     },
     {
@@ -156796,7 +157471,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-03T22:56:11.736460+00:00"
     },
     {
@@ -156841,7 +157516,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-09T14:48:39.633519+00:00"
     },
     {
@@ -156856,7 +157531,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-04T19:35:53.979953+00:00"
     },
     {
@@ -156871,7 +157546,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-30T17:39:33.338083+00:00"
     },
     {
@@ -156976,7 +157651,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-30T13:52:11.060117+00:00"
     },
     {
@@ -156991,7 +157666,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-10T15:42:25.799065+00:00"
     },
     {
@@ -157006,7 +157681,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-10T15:42:25.799065+00:00"
     },
     {
@@ -157021,7 +157696,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-10T15:42:25.799065+00:00"
     },
     {
@@ -157036,7 +157711,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-10T15:42:25.799065+00:00"
     },
     {
@@ -157051,7 +157726,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-30T13:52:11.060117+00:00"
     },
     {
@@ -157066,7 +157741,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-06T15:12:38.545754+00:00"
     },
     {
@@ -157096,7 +157771,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-07T17:05:35.993770+00:00"
     },
     {
@@ -166381,7 +167056,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -166606,7 +167281,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-30T18:10:33.273554+00:00"
     },
     {
@@ -176821,7 +177496,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-29T15:03:34.143703+00:00"
     },
     {
@@ -177631,7 +178306,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T15:55:34.816548+00:00"
     },
     {
@@ -177646,7 +178321,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-15T10:54:20.358954+00:00"
     },
     {
@@ -177661,7 +178336,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-22T01:47:41.780882+00:00"
     },
     {
@@ -177676,7 +178351,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -180691,7 +181366,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T16:30:34.256418+00:00"
     },
     {
@@ -190546,7 +191221,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-26T16:27:09.811336+00:00"
     },
     {
@@ -201481,7 +202156,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-26T17:58:46.342220+00:00"
     },
     {
@@ -201526,7 +202201,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-25T16:54:15.888275+00:00"
     },
     {
@@ -212506,7 +213181,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-16T11:08:58.482319+00:00"
     },
     {
@@ -212551,7 +213226,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-24T17:05:14.108979+00:00"
     },
     {
@@ -238171,7 +238846,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-14T04:08:42.921092+00:00"
     },
     {
@@ -241126,7 +241801,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-20T14:56:00.719597+00:00"
     },
     {
@@ -269416,7 +270091,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-23T17:18:35.633357+00:00"
     },
     {
@@ -274231,7 +274906,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T00:00:50.149074+00:00"
     },
     {
@@ -298051,7 +298726,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-19T00:00:50.149074+00:00"
     },
     {
@@ -303001,7 +303676,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-16T14:46:20.823364+00:00"
     },
     {
@@ -334471,7 +335146,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-06-29T15:43:54.689150+00:00"
     },
     {
@@ -361681,7 +362356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T14:07:22.206993+00:00"
     },
     {
@@ -361696,7 +362371,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T14:07:22.206993+00:00"
     },
     {
@@ -363991,7 +364666,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T22:51:25.772674+00:00"
     },
     {
@@ -375091,7 +375766,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-05T08:31:58.334574+00:00"
     },
     {
@@ -377926,7 +378601,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-11-10T01:10:46.069766+00:00"
     },
     {
@@ -390976,7 +391651,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-29T14:56:05.070673+00:00"
     },
     {
@@ -390991,7 +391666,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-16T18:29:33.380303+00:00"
     },
     {
@@ -413941,7 +414616,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-23T20:59:11.181482+00:00"
     },
     {
@@ -463396,7 +464071,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -518476,7 +519151,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-28T12:02:56.265488+00:00"
     },
     {
@@ -539836,7 +540511,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-24T21:09:51.663437+00:00"
     },
     {
@@ -539881,7 +540556,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-20T19:49:06.924956+00:00"
     },
     {
@@ -539896,7 +540571,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-30T19:22:57.194236+00:00"
     },
     {
@@ -539911,7 +540586,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -548356,7 +549031,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-26T12:00:17.150269+00:00"
     },
     {
@@ -617416,7 +618091,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-21T02:35:59.760309+00:00"
     },
     {
@@ -621496,7 +622171,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-10-16T10:28:35.731431+00:00"
     },
     {
@@ -622756,7 +623431,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-05-30T02:13:14.564660+00:00"
     },
     {
@@ -624211,7 +624886,7 @@
       "language": "de_preferred",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-09T09:40:50.484386+00:00"
     },
     {
@@ -624721,7 +625396,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -625516,7 +626191,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-26T12:44:44.613472+00:00"
     },
     {
@@ -625681,7 +626356,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-20T12:41:36.256191+00:00"
     },
     {
@@ -625891,7 +626566,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-18T12:38:54.335309+00:00"
     },
     {
@@ -625906,7 +626581,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-18T12:38:54.335309+00:00"
     },
     {
@@ -625966,7 +626641,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-08-03T19:34:36.421005+00:00"
     },
     {
@@ -625981,7 +626656,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T18:59:33.721974+00:00"
     },
     {
@@ -625996,7 +626671,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-29T14:10:28.506323+00:00"
     },
     {
@@ -626011,7 +626686,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "greenhouse",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -626701,7 +627376,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-28T13:55:08.053937+00:00"
     },
     {
@@ -626731,7 +627406,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-22T19:21:50.699234+00:00"
     },
     {
@@ -626776,7 +627451,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T09:51:01.649028+00:00"
     },
     {
@@ -626791,7 +627466,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626806,7 +627481,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626821,7 +627496,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626836,7 +627511,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626851,7 +627526,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626866,7 +627541,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-07-01T14:22:08.683797+00:00"
     },
     {
@@ -626881,7 +627556,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -626896,7 +627571,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "smartrecruiters",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -626911,7 +627586,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "personio",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-04-17T12:27:56.577797+00:00"
     },
     {
@@ -626926,7 +627601,7 @@
       "language": "unknown",
       "visa": "sponsor",
       "source": "lever",
-      "last_seen": "2026-12-20T16:52:35.060240+00:00",
+      "last_seen": "2026-12-20T21:12:11.086907+00:00",
       "first_seen": "2026-09-03T10:35:16.081297+00:00"
     }
   ]
